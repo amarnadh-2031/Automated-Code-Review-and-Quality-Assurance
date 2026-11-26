@@ -1,0 +1,3 @@
+@echo off
+echo Starting CodePulse React Frontend...
+cmd /c "npm run dev"

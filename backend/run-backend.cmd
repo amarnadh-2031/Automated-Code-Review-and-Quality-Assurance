@@ -1,0 +1,3 @@
+@echo off
+echo Starting CodePulse Backend Server...
+call "%~dp0mvn.cmd" spring-boot:run

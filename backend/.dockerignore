@@ -1,0 +1,9 @@
+target/
+mvn-dist/
+uploads/
+reports/
+*.log
+.env
+.idea/
+.vscode/
+
